@@ -2,7 +2,7 @@
 
 ## OAuth Support
 
-Bungie.net supports a subset of OAuth 2.0 (`<a href="https://tools.ietf.org/html/rfc6749" target="_blank">RFC 6749</a>`) as described in the following sections.
+Bungie.net supports a subset of OAuth 2.0 ([RFC 6749] (https://tools.ietf.org/html/rfc6749)) as described in the following sections.
 
 
 ### Authorization Grant

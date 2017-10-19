@@ -109,3 +109,21 @@ The client must add both its assigned API key (from the portal) and the access t
 The API key supplied must be the key associated with the client ID used to get the access token. This is identical to the way authentication currently works in Bungie.net.
 
 Unlike the existing Bungie.net authorization mechanism, the Bungie.net will return a HTTP 401 response code if the Authorization header cannot be accepted for any reason, including if the OAuth access token has expired.
+
+# Cross Site Request Forgery Mitigation
+
+The Authorization URL accepts a ‘state’ parameter which will be echoed back on your Redirect URL. Your application should generate a random value that an attacker could not guess. It should then verify that value is the same when it gets the code back via the Redirect URL.
+There are several good write-ups about the use of the state parameter on the internet with respect to OAuth 2.0.  For example:
+
+http://www.twobotechnologies.com/blog/2014/02/importance-of-state-in-oauth2.html
+
+We recommend you make use of the state parameter in your implementation.
+
+# Signing in via the System Web Browser
+One of the key values of this authentication mechanism is that it makes it possible for users to enter their credentials into the default system web browser. Contrast this with using an in-app web view which can allow a mischievous application to collect a user's credentials without the user's knowledge.
+
+Using a web view is strongly discouraged by Bungie. We will block it using technical means where possible. In the very least, applications that implement the sign in flow via a web view will not be featured or promoted on Bungie.net in any way. We may take other measures as well.
+
+It is not that we do not trust app developers, but we want to set a consistent example for users. Users should be wary of entering credentials in applications that are not the custodians of those credentials. Users can only confirm they are authenticating with Sony, Microsoft, or Bungie if they have the user interface provided by the browser, including the URL and the https certificate information.
+
+iOS applications may use the SFSafariViewContoller class instead of switching to Safari. Android applications may use Chrome Custom Tabs.  Web applications may not use an iframe, the URL bar where the user is authorizing or signing in must always be visible. 

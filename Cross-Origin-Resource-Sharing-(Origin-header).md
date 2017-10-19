@@ -17,7 +17,7 @@ The Origin in this case is ‘https://example.com’ exactly as it appears in th
 
 Even if your application will only call APIs that do not require authentication, you can benefit by linking your Origin to your API key. API calls that were previously not permitted due security features related to Cross Origin Resource Sharing (CORS) will start to work.
 
-# ## Origin requirement
+# Origin requirement
 
 Bungie.net requires that if a platform request contains an origin header that it match the origin header registered with the application as determined by the API key in that request. If there is not a match, or the origin has not been configured for the application the request will be rejected.
 

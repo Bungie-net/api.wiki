@@ -4,7 +4,7 @@ The scope protects your user by letting them have some insight into what an appl
 
 | Scope | Value | Description |
 | ------ | ------| ------------ |
-| ReadBasicUserProfile |1 | Read user profile information such as the user's handle, Xbox and PSN account names, and Destiny characters. |
+| ReadBasicUserProfile |1 | Read user profile information such as the user's handle, Xbox, Blizzard, and PSN account names, and Destiny characters. |
 | MoveEquipDestinyItems | 32 | Move or equip Destiny items |
 | ReadDestinyInventoryAndVault | 64 | Read user's Destiny vault and character inventory. |
 | ReadUserData | 128 | Read user data such as web notifications, clan/group memberships,   recent activity, and muted users. |

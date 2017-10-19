@@ -64,21 +64,24 @@ The redirect_uri parameter is optional. If it is present, it must be a case sens
 
 The following is a request by a confidential client using the Authorization header.
 
-POST https://www.bungie.net/platform/app/oauth/token/ HTTP/1.1
-Authorization: Basic czZCaGRSa3F0MzpnWDFmQmF0M2JW
-Content-Type: application/x-www-form-urlencoded
-grant_type=authorization_code&code=SplxlOBeZQQYbYS6WxSbIA
+    POST https://www.bungie.net/platform/app/oauth/token/ HTTP/1.1
+    Authorization: Basic czZCaGRSa3F0MzpnWDFmQmF0M2JW
+    Content-Type: application/x-www-form-urlencoded
+
+    grant_type=authorization_code&code=SplxlOBeZQQYbYS6WxSbIA
+
 An example successful response:
-HTTP/1.1 200 OK
-Content-Type: application/json;charset=UTF-8
-{
-"access_token":"2YotnFZFEjr1zCsicMWpAA",
-"token_type":"Bearer",
-"expires_in":3600,
-"refresh_token":"tGzv3JOkF0XG5Qx2TlKWIA",
-"refresh_expires_in": 7776000
-"membership_id":"4352344"
-}
+
+    HTTP/1.1 200 OK
+    Content-Type: application/json;charset=UTF-8
+    {
+        "access_token":"2YotnFZFEjr1zCsicMWpAA",
+        "token_type":"Bearer",
+        "expires_in":3600,
+        "refresh_token":"tGzv3JOkF0XG5Qx2TlKWIA",
+        "refresh_expires_in": 7776000
+        "membership_id":"4352344"
+    }
 
 The token_type is always “Bearer”. Bungie.net adds two additional parameters: membership_id which is the Bungie.net membership ID of the authenticated user. The “refresh_expires_in” provides the number of seconds before the refresh token expires.
 

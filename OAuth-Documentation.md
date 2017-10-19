@@ -74,6 +74,7 @@ An example successful response:
 
     HTTP/1.1 200 OK
     Content-Type: application/json;charset=UTF-8
+
     {
         "access_token":"2YotnFZFEjr1zCsicMWpAA",
         "token_type":"Bearer",
@@ -91,8 +92,8 @@ Note: A public client differs from a confidential client in that it is not issue
 
 A confidential client may refresh an access token by making a refresh request to the token endpoint, using the following parameters in the body of the POST request.
 
-grant_type: Value must be set to “refresh_token”
-refresh_token: Previously issued refresh token
++ grant_type: Value must be set to “refresh_token”
+- refresh_token: Previously issued refresh token
 
 The client must not include the scope parameter. The new access token will have the same scope as the one being refreshed.
 

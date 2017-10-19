@@ -93,7 +93,7 @@ Note: A public client differs from a confidential client in that it is not issue
 A confidential client may refresh an access token by making a refresh request to the token endpoint, using the following parameters in the body of the POST request.
 
 + grant_type: Value must be set to “refresh_token”
-- refresh_token: Previously issued refresh token
++ refresh_token: Previously issued refresh token
 
 The client must not include the scope parameter. The new access token will have the same scope as the one being refreshed.
 
@@ -101,9 +101,9 @@ The client must not include the scope parameter. The new access token will have 
 
 The client must add both its assigned API key (from the portal) and the access token to each request using the Authorization header. For example:
 
-GET /resource HTTP/1.1
-Authorization: Bearer mF_9.B5f-4.1JqM
-X-API-Key: 8d6484be63a845848a9affde4ec9f682
+    GET /resource HTTP/1.1
+    Authorization: Bearer mF_9.B5f-4.1JqM
+    X-API-Key: 8d6484be63a845848a9affde4ec9f682
 
 The API key supplied must be the key associated with the client ID used to get the access token. This is identical to the way authentication currently works in Bungie.net.
 

@@ -39,15 +39,15 @@ Redirection endpoint: Developer provides this value in the application portal.
 
 The client constructs the request URI by adding the following parameters to the query component of the authorization endpoint.
 
-response_type: Must be “code”
-client_id: Provided by the portal
-state: An opaque value used by the client to maintain state between the request and the callback. The parameter should be used for preventing cross-site request forgery as described in section 10.12 of the OAuth 2.0 specification.
++response_type: Must be “code”
++client_id: Provided by the portal
++state: An opaque value used by the client to maintain state between the request and the callback. The parameter should be used for preventing cross-site request forgery as described in section 10.12 of the OAuth 2.0 specification.
+
 The redirect_uri parameter is optional. If it is present, it must be a case sensitive exact match with the value registered in the portal.
 
 Do not include the scope parameter. Bungie.net does not define a syntax for this parameter and will reject requests that specify a scope.
 
-GET https://www.bungie.net/en/oauth/authorize?client_id=12345&response_type=code
-&state=6i0mkLx79Hp91nzWVeHrzHG4
+    GET https://www.bungie.net/en/oauth/authorize?client_id=12345&response_type=code&state=6i0mkLx79Hp91nzWVeHrzHG4
 
 The response is consistent with section 4.1.2 of the OAuth 2.0 specification.
 

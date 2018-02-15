@@ -27,7 +27,8 @@ Which performs a bitwise AND operation, and checks if the result is equal to the
 ```
 101
 &100
-----
+
+====
 100
 ```
 

@@ -1,10 +1,12 @@
 Welcome to the api wiki!
 
-Table of contents:
+## Initial Setup:
 
-1. [Bungie.net Application Portal](https://github.com/Bungie-net/api/wiki/Bungie.net-Application-Portal)
-2. [OAuth 2.0 Documentation](https://github.com/Bungie-net/api/wiki/OAuth-Documentation)
-3. [Cookies](https://github.com/Bungie-net/api/wiki/Cookies)
-4. [Cross Origin Resource Sharing (Origin header)](https://github.com/Bungie-net/api/wiki/Cross-Origin-Resource-Sharing-(Origin-header))
-5. [Scopes](https://github.com/Bungie-net/api/wiki/Scopes)
+[Bungie.net Application Portal](https://github.com/Bungie-net/api/wiki/Bungie.net-Application-Portal)
 
+## FAQ:
+[OAuth 2.0 Documentation](https://github.com/Bungie-net/api/wiki/OAuth-Documentation)
+[Cookies](https://github.com/Bungie-net/api/wiki/Cookies)
+[Cross Origin Resource Sharing (Origin header)](https://github.com/Bungie-net/api/wiki/Cross-Origin-Resource-Sharing-(Origin-header))
+[Scopes](https://github.com/Bungie-net/api/wiki/Scopes)
+[Flags Enumerations, How do they work?](https://github.com/Bungie-net/api/wiki/FAQ:-Flags-Enumerations,-how-do-they-work%3F)

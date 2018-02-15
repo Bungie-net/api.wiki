@@ -20,10 +20,12 @@ When you want to test for a specific state, you can perform a [bitwise AND opera
 
 Which performs a bitwise AND operation, and checks if the result is equal to the value of ItemState.Masterwork (4).
 
-` 101`
-`&100`
-`----`
-`100`
+```
+101
+&100
+----
+100
+```
 
 In this case, because the 3rd bit (value 4) is set, the bitwise AND operation returns 4: which indicates that the bit we were testing for was set.  If the bit wasn't set, then the AND would have returned 0 and the if statement we wrote above would fail.
 

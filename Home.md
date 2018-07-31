@@ -7,6 +7,7 @@ Welcome to the api wiki!
 ## FAQ:
 * [OAuth 2.0 Documentation](https://github.com/Bungie-net/api/wiki/OAuth-Documentation)
 * [Cookies](https://github.com/Bungie-net/api/wiki/Cookies)
+* [Affinitization: Benefits, Drawbacks, how-to](https://github.com/Bungie-net/api/wiki/Affinitization:-benefits,-drawbacks,-how-to)
 * [Cross Origin Resource Sharing (Origin header)](https://github.com/Bungie-net/api/wiki/Cross-Origin-Resource-Sharing-(Origin-header))
 * [Scopes](https://github.com/Bungie-net/api/wiki/Scopes)
 * [Flags Enumerations, How do they work?](https://github.com/Bungie-net/api/wiki/FAQ:-Flags-Enumerations,-how-do-they-work%3F)

@@ -23,3 +23,7 @@ In these situations, I highly recommend you ignore the set-cookie header for the
 # Why do I have to worry about this?
 
 In an ideal world, we'd have a setting in the Application Settings page that would let you choose the type of app you're using and send/not send this affinitization cookie based on your type of application... but as it is, I don't think we're going to have time to implement that.  Therefore, if you want to maximize your throughput to the API and minimize your chance of being throttled or blocked while maximizing your interactivity, it'll be up to you to follow the guidelines listed above!
+
+# How do I ignore Affinitization?
+
+It will depend on the library you're using for your HTTP requests.  Consult its documentation about how your library handles cookies.  It may provide functionality to let you ignore set-cookie headers in the response, to not pass cookies at all, or to remove cookies that have been set before making subsequent requests.

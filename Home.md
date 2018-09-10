@@ -14,3 +14,4 @@ Welcome to the api wiki!
 
 ## How-tos (for now just links to questions asked and answered in Issues)
 * [Get a player's current activity](https://github.com/Bungie-net/api/issues/421)
+* [Allow your users to sign out of your app through Bungie.net](https://github.com/Bungie-net/api/issues/661)

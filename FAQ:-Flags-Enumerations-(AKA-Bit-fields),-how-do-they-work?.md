@@ -1,10 +1,10 @@
-I received a message today indicating that people have had frequent questions and confusion about flags enumerations and how they can be used.  I will attempt to clarify a bit for the sake of those using the API who have never had to deal with them!
+I received a message today indicating that people have had frequent questions and confusion about bit fields/flags enumerations and how they can be used.  I will attempt to clarify a bit for the sake of those using the API who have never had to deal with them!
 
-### About Flags Enumerations
+### About Flags Enumerations/Bit fields
 
 In our API, we make judicious use of "[Flags Enumerations](http://geekswithblogs.net/BlackRabbitCoder/archive/2010/07/22/c-fundamentals-combining-enum-values-with-bit-flags.aspx)".  It allows us to send a variety of information about an entity in a more compact form.
 
-In our documentation, we call out when Enumerations are flags (see [DestinyItemState](https://bungie-net.github.io/multi/schema_Destiny-ItemState.html#schema_Destiny-ItemState) for an example).  You'll note that each value corresponds with either 0 or increasingly ascending numbers that are powers of 2.
+In our documentation, we call out when Enumerations are flags/bit fields (see [DestinyItemState](https://bungie-net.github.io/multi/schema_Destiny-ItemState.html#schema_Destiny-ItemState) for an example).  You'll note that each value corresponds with either 0 or increasingly ascending numbers that are powers of 2.
 
 To understand what's happening here, picture the number you're receiving represented in binary form.  For instance, let's say that you get back a DestinyItemState where the item is Locked and is a Masterwork item.  You'll get back the value:
 

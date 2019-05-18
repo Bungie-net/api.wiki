@@ -1,4 +1,4 @@
-A modest collection of documentation for the Destiny 3D content available on Bungie.net.
+A modest collection of documentation for the Destiny 3D content available on Bungie.net. This is not yet comprehensive, and will grow over time. 
 
 In the Destiny 2 content on Bungie.net, we have 3D assets and metadata for the following kinds of items:
 * Weapons
@@ -25,7 +25,7 @@ Render models have multiple 'parts' that should be drawn during different render
 9. redacted09
 10 redacted10
 11. redacted11
-12. depth prepass (A depth-only pre-pass render is available, but probably not necessary)
+12. depth prepass (a depth-only pre-pass stage is available, but not always necessary)
 13. redacted13
 14. redacted14
 15. redacted15
@@ -53,5 +53,33 @@ Level of detail starts at the highest level (0), and gradually decreases to the 
  11. lod_category_count
 ~~~~
 
+### Textures
+- Diffuse
+  - JPEG format
+  - Often grayscale, to be colored in with the dye albedo colors
+  - Blends with the dye detail diffuse texture 
+- Normal
+  - PNG format
+  - A traditional normal map texture - [https://en.wikipedia.org/wiki/Normal_mapping](https://en.wikipedia.org/wiki/Normal_mapping)
+  - Blends with the dye detail normal texture
+- Gearstack (or gstack)
+  - PNG format
+  - A collection of additional properties for use in the fragment / pixel shader
+  - Channels contain dye application strength, fringe / transparency testing, and more
+  - To be documented in detail soon™
+
 ### Gear Dye Material Properties
-Coming soon™
+Gear items and shader have have dyes with different material properties, which affect how an item is rendered in the fragment / pixel shader. 
+
+- Default Dyes
+  - The dyes to be shown when no shader dyes are being applied
+  - Overridden by equipped / applied shader dyes
+- Special Dyes
+  - Coming soon™
+- Locked Dyes
+  - These dyes are intended to always be rendered, regardless of the shader being applied
+  - This was more common in Destiny 1 (exotics that didn't change with shaders)
+  - Less frequent now in Destiny 2
+
+More details coming soon™
+

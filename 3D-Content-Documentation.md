@@ -69,7 +69,7 @@ Level of detail starts at the highest level (0), and gradually decreases to the 
   - To be documented in detail soon™
 
 ### Gear Dye Material Properties
-Gear items and shader have have dyes with different material properties, which affect how an item is rendered in the fragment / pixel shader. 
+Gear pieces and shaders items have have dyes with different material properties, which affect how a model is rendered in the fragment / pixel shader. 
 
 - Default Dyes
   - The dyes to be shown when no shader dyes are being applied

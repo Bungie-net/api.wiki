@@ -55,20 +55,20 @@ Level of detail starts at the highest level (0), and gradually decreases to the 
 
 ### Textures
 - Diffuse
-  - JPEG format
+  - JPEG format (lossy)
   - Often grayscale, to be colored in with the dye albedo colors
   - Blends with the dye detail diffuse texture 
 - Normal
-  - PNG format
+  - PNG format (lossless)
   - A traditional normal map texture - [https://en.wikipedia.org/wiki/Normal_mapping](https://en.wikipedia.org/wiki/Normal_mapping)
   - Blends with the dye detail normal texture
 - Gearstack (or gstack)
-  - PNG format
+  - PNG format (lossless)
   - A collection of additional properties for use in the fragment / pixel shader
   - Channels contain dye application strength, fringe / transparency testing, and more
-  - To be documented in detail soon™
+  - To be documented in more detail soon™
 
-### Gear Dye Material Properties
+### Gear Dyes
 Gear pieces and shaders items have have dyes with different material properties, which affect how a model is rendered in the fragment / pixel shader. 
 
 - Default Dyes
@@ -78,8 +78,48 @@ Gear pieces and shaders items have have dyes with different material properties,
   - Coming soon™
 - Locked Dyes
   - These dyes are intended to always be rendered, regardless of the shader being applied
-  - This was more common in Destiny 1 (exotics that didn't change with shaders)
+  - This was more common in Destiny 1 (many exotics didn't change with shaders)
   - Less frequent now in Destiny 2
+
+### Gear Dye Material Properties
+All material properties are of the type vec4f (vectors of 4 floats).
+
+~~~~
+detail_diffuse_transform
+detail_normal_transform
+spec_aa_xform
+
+primary_emissive_tint_color_and_intensity_bias
+secondary_emissive_tint_color_and_intensity_bias
+
+specular_properties
+lobe_pbr_params
+tint_pbr_params
+emissive_pbr_params
+
+primary_albedo_tint
+primary_material_params
+primary_material_advanced_params
+primary_roughness_remap
+
+secondary_albedo_tint
+secondary_material_params
+secondary_material_advanced_params
+secondary_roughness_remap
+
+primary_worn_albedo_tint
+primary_wear_remap
+primary_worn_roughness_remap
+primary_worn_material_parameters
+
+secondary_worn_albedo_tint
+secondary_wear_remap
+secondary_worn_roughness_remap
+secondary_worn_material_parameters
+
+primary_subsurface_scattering_strength_and_emissive
+secondary_subsurface_scattering_strength_and_emissive
+~~~~
 
 More details coming soon™
 

@@ -38,7 +38,7 @@ GetLinkedProfiles has a new querystring parameter that you can pass if you need 
 
 These unplayable Destiny Profiles will still be able to be queried for directly using their membership and character IDs, and can even still have write actions performed against them if needed: however, it is recommended that you refrain from showing unplayable Profiles unless you have a compelling reason to do so, as players will no longer be able to use those Profiles in the game itself.
 
-**If you are using GetMembershipDataById, now would be a good time to switch your implementations to use GetLinkedProfiles**.  It should both reduce the number of calls you need to make to get relevant data, and it will return you only memberships with actual, valid Destiny Profile data instead of all possible memberships (which may or may not have Destiny Profile data).
+**If you are using UserServices.GetMembershipDataById, now would be a good time to switch your implementations to use GetLinkedProfiles**.  It should both reduce the number of calls you need to make to get relevant data, and it will return you only memberships with actual, valid Destiny Profile data instead of all possible memberships (which may or may not have Destiny Profile data).  It will also be the primary way to get Cross Save information, which we are not planning on adding to GetMembershipDataById.
 
 ## Determining the Platforms on Which a Destiny Profile Can Play
 

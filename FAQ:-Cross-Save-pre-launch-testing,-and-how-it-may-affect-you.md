@@ -38,6 +38,8 @@ GetLinkedProfiles has a new querystring parameter that you can pass if you need 
 
 These unplayable Destiny Profiles will still be able to be queried for directly using their membership and character IDs, and can even still have write actions performed against them if needed: however, it is recommended that you refrain from showing unplayable Profiles unless you have a compelling reason to do so, as players will no longer be able to use those Profiles in the game itself.
 
+**If you are using GetMembershipDataById, now would be a good time to switch your implementations to use GetLinkedProfiles**.  It should both reduce the number of calls you need to make to get relevant data, and it will return you only memberships with actual, valid Destiny Profile data instead of all possible memberships (which may or may not have Destiny Profile data).
+
 ## Determining the Platforms on Which a Destiny Profile Can Play
 
 There are other new fields that will be coming with Cross Save to show you additional details about a profiles' status, but for compatibility purposes the most important data to know is what Platforms a given Profile can play on.  This will be found in the Linked profiles data.  **DestinyLinkedProfilesResponse** contains a new "**applicableMembershipTypes**" property.  This is the list of all Membership Types (for our purposes, Platforms) on which this Profile can play Destiny.  If a Profile is not cross saved, it will be the memberships’ original platform.  If it is engaged in Cross Save, it will be a list of all platforms on which it can play.  If it is no longer a playable Profile due to Cross Save, it will be empty.

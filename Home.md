@@ -11,6 +11,7 @@ Welcome to the api wiki!
 * [Cross Origin Resource Sharing (Origin header)](https://github.com/Bungie-net/api/wiki/Cross-Origin-Resource-Sharing-(Origin-header))
 * [Scopes](https://github.com/Bungie-net/api/wiki/Scopes)
 * [Flags Enumerations, How do they work?](https://github.com/Bungie-net/api/wiki/FAQ:-Flags-Enumerations,-how-do-they-work%3F)
+* [Cross Save, and how it may affect you](https://github.com/Bungie-net/api/wiki/FAQ:-Cross-Save-pre-launch-testing,-and-how-it-may-affect-you)
 
 ## How-tos (for now just links to questions asked and answered in Issues)
 * [Get a player's current activity](https://github.com/Bungie-net/api/issues/421)

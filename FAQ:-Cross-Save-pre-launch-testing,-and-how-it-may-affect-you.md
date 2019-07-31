@@ -28,7 +28,7 @@ First, let's go over some basic terms and concepts that will be helpful for this
 
 Currently, all Membership IDs have an associated Membership Type: up to now, this has represented the platform on which a profile plays.  After cross save, Membership Types will no longer be able to meaningfully tell you what Platform a given Profile plays on: only the Platform on which it was originally created.
 
-Our endpoints will still return this data, and our endpoints will still require you to pass it forward: but as time allows, new endpoints that we write and hopefully existing ones will be converted such that they no longer require the Membership Type.  And as you’ll see in the next section, though Membership Type is no longer the one-stop-shop for what platform a Profile plays on.  The applicableMembershipTypes property being added to GetLinkedProfiles' response, as detailed below, will get you more appropriate information in a post-Cross Save world.
+Our endpoints will still return this data, and our endpoints will still require you to pass it forward: but as time allows, new endpoints that we write and hopefully existing ones will be converted such that they no longer require the Membership Type.  And as you’ll see in the next section, though Membership Type is no longer the one-stop-shop for what platform a Profile plays on.  The appliesToMembershipTypes property being added to GetLinkedProfiles' response, as detailed below, will get you more appropriate information in a post-Cross Save world.
 
 ## Changes to Destiny Profiles and Default Visibility
 
@@ -42,7 +42,7 @@ These unplayable Destiny Profiles will still be able to be queried for directly 
 
 ## Determining the Platforms on Which a Destiny Profile Can Play
 
-There are other new fields that will be coming with Cross Save to show you additional details about a profiles' status, but for compatibility purposes the most important data to know is what Platforms a given Profile can play on.  This will be found in the Linked profiles data.  **DestinyLinkedProfilesResponse** contains a new "**applicableMembershipTypes**" property.  This is the list of all Membership Types (for our purposes, Platforms) on which this Profile can play Destiny.  If a Profile is not cross saved, it will be the memberships’ original platform.  If it is engaged in Cross Save, it will be a list of all platforms on which it can play.  If it is no longer a playable Profile due to Cross Save, it will be empty.
+There are other new fields that will be coming with Cross Save to show you additional details about a profiles' status, but for compatibility purposes the most important data to know is what Platforms a given Profile can play on.  This will be found in the Linked profiles data.  **DestinyLinkedProfilesResponse** contains a new "**appliesToMembershipTypes**" property.  This is the list of all Membership Types (for our purposes, Platforms) on which this Profile can play Destiny.  If a Profile is not cross saved, it will be the memberships’ original platform.  If it is engaged in Cross Save, it will be a list of all platforms on which it can play.  If it is no longer a playable Profile due to Cross Save, it will be empty.
 
 ## Destiny Version Ownership in Cross Save
 

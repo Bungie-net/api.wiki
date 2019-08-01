@@ -4,7 +4,7 @@ Fortunately, from an API perspective the answer is "not a lot".
 
 **Before Shadowkeep launches**, we'll encourage players to link their Steam profile through Bungie.net if they have a Blizzard membership.
 
-**When Shadowkeep goes live**, a migration process is going to take anyone who has done that pairing and ***preserve* their original membership ID** from Blizzard (thus keeping all of your historical stats etc), but is going to ***change* the membershipType of that Membership to 3 (TigerSteam)**.
+**When Shadowkeep goes live**, a migration process is going to take anyone who has done that linking and ***preserve* their original membership ID** from Blizzard (thus keeping all of your historical stats etc), but is going to ***change* the membershipType of that Membership to 3 (TigerSteam)**.
 
 **Any users who did not link a Steam account before Shadowkeep goes live** will have the membership type changed once they link a Steam account, and until then the old membership ID of yet-to-be-migrated accounts will retain a membership type of 4 (TigerBattleNet).
 

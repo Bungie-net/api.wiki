@@ -69,3 +69,13 @@ UPDATE: There is a deeper bug in the stats system that will cause us to not be a
 Write actions such as Transfer, Equip, etc... are all endpoints that *infer* the membership ID you're talking about based on the Membership Type that you pass in.  You'll notice that there's no parameter in any of these endpoints to pass a membership ID.
 
 Future revisions of these endpoints will allow more explicit entry of Membership ID to make how it is used more obvious in a post-cross-save world, but when those will come into existence is TBD.  For now, **if you are calling write actions you will need to pass the *original* Membership Type for the Membership ID that you want to perform actions against** in endpoints where we only allow the passing of Membership Type.  The Membership Type in these situations will not be overridden by Cross Save, and will map to the original Membership ID of the linked Destiny Profile for that Platform.
+
+## Player Search and Cross Save
+
+Currently, if you are performing gamertag search with SearchDestinyPlayer, by default we return the Membership ID and Destiny Profile that were originally associated with that gamertag, and not the active Destiny Profile that can play with that gamertag's account.  You may have noticed this if you search for some of these test users who have already been cross saved.  This allowed user search to continue returning historical accounts, but would make for extra work for apps that want to show current rather than historical information.
+
+We are making plans at the moment to **return the *currently active* Cross Save Membership ID/Destiny Profile *instead* if you have cross save enabled**.  This does mean that, by default, gamertag search will no longer find accounts made inactive by Cross Save.
+
+This will simplify the workflow for those of you (including us) who only want to see the currently active Destiny account for a gamertag/platform name.
+
+**For those of you who want to do gamertag/platform name searches for the historical/inactive accounts**, we will add an option to the search for your use case.  A new "returnOriginalProfile" querystring parameter will be added.  If that's set to true, you will get the original destiny profile - if any - for that gamertag/platform name.

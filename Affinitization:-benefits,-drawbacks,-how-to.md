@@ -4,7 +4,7 @@ Affinitization is when your requests are allocated to a specific Bungie.net serv
 
 # How is affinitization set?
 
-Affinity is set by honoring and passing the **Q6dA7jjmn3WPGkYAhga2oHvTT+8b849OPtfBrw@@** cookie in subsequent requests, which gets set as a set-cookie header in the response to any request to the server that doesn't have the cookie already set.
+Affinity is set by honoring and passing the **Q6dA7jjmn3WPBQVW4Frm5i3QXv0q+I9ddZfGro+PognXQwjW** cookie in subsequent requests, which gets set as a set-cookie header in the response to any request to the server that doesn't have the cookie already set.
 
 # When SHOULD I affinitize?
 
@@ -18,7 +18,7 @@ In this situation, since the app is for a single user - and thus making requests
 
 If your app is **performing a large number of bulk actions**, or **if it is not interactive** (performing write actions along with read actions), you will gain no real benefits from affinitization: you're only setting yourself up for potential problems as all of your requests will go to a single Bungie.net server, which could result in your requests being throttled or blocked entirely.
 
-In these situations, I highly recommend you ignore the set-cookie header for the "Q6dA7jjmn3WPGkYAhga2oHvTT+8b849OPtfBrw@@" cookie, and don't pass it in subsequent requests.  Doing this will keep your requests non-affinitized, and will spread your requests out to multiple BNet servers.
+In these situations, I highly recommend you ignore the set-cookie header for the "Q6dA7jjmn3WPBQVW4Frm5i3QXv0q+I9ddZfGro+PognXQwjW" cookie, and don't pass it in subsequent requests.  Doing this will keep your requests non-affinitized, and will spread your requests out to multiple BNet servers.
 
 # Why do I have to worry about this?
 

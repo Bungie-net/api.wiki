@@ -4,6 +4,8 @@ We have made several changes to the API for our next deployment (tentatively 201
 
 Many of these changes are breaking: to continue supporting Sockets and Plugs, you will likely need to make changes to your own code to accommodate.
 
+Later this week, I will post the preview documentation and Swagger Specs for the changes mentioned below, so that you can better see an adapt to the scope of these changes.  I will update this document with links once that happens.
+
 ## Fake Plug Sets
 
 We are now generating a large set of "Bungie.net sourced" plug sets.  These "Fake" plug sets should behave the same as game sourced ones, with the caveat that **their hash identifier should not be trusted to remain static between content versions**.  Fake Plug Sets will have a new "**isFakePlugSet**" property set to true in their **DestinyPlugSetDefinition**.

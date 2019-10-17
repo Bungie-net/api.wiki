@@ -4,7 +4,11 @@ We have made several changes to the API for our next deployment (tentatively 201
 
 Many of these changes are breaking: to continue supporting Sockets and Plugs, you will likely need to make changes to your own code to accommodate.
 
-Later this week, I will post the preview documentation and Swagger Specs for the changes mentioned below, so that you can better see an adapt to the scope of these changes.  I will update this document with links once that happens.
+Branch with Swagger Specs for this 2.4.1 change:
+https://github.com/Bungie-net/api/tree/2.4.1
+
+Branch with updated documentation (download to use):
+https://github.com/Bungie-net/Bungie-net.github.io/tree/2.4.1
 
 ## Fake Plug Sets
 

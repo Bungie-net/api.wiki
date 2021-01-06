@@ -115,7 +115,7 @@ Unlike the existing Bungie.net authorization mechanism, the Bungie.net will retu
 The Authorization URL accepts a ‘state’ parameter which will be echoed back on your Redirect URL. Your application should generate a random value that an attacker could not guess. It should then verify that value is the same when it gets the code back via the Redirect URL.
 There are several good write-ups about the use of the state parameter on the internet with respect to OAuth 2.0.  For example:
 
-http://www.twobotechnologies.com/blog/2014/02/importance-of-state-in-oauth2.html
+https://auth0.com/docs/protocols/state-parameters
 
 We recommend you make use of the state parameter in your implementation.
 

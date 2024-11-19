@@ -1,5 +1,7 @@
 Welcome to the api wiki!
 
+You can file Issues if you want to report bugs, request enhancements, or need clarification. Issues that have not had any updates for one year will be marked as stale, and stale issues will be closed after one week.
+
 ## Initial Setup:
 
 * [Bungie.net Application Portal](https://github.com/Bungie-net/api/wiki/Bungie.net-Application-Portal)
